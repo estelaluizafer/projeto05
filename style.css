@@ -1,0 +1,33 @@
+body {background-color:lightskyblue; 
+    margin:0 ;}
+    #menu {background-color: aquamarine;
+    width:300px; height:1500px; text-align: center; float: left; margin-top:-27px;}
+    .foto {width: 150px; margin-top:70px; 
+    border-radius: 50%; border:6px double blue; box-shadow: 5px 5px 5px pink;}
+    h1,h2 {font: size 1.6rem; color: brown;
+    font-family: sans-serif; text-shadow: 5px 5px 5px pink;}
+    .links1 {text-decoration:none; color: forestgreen; font-size: 1.6rem; font-family: serif; display: flex; flex-direction: column; padding: 1rem 0; 
+    transition: all 0.5s ease;}
+     .links1:hover {background-color:deeppink; color: darkturquoise; font-size:1.6 rem; font-weight: 700;}
+
+     #info01 {background-color:white; margin:1rem 1rem 0.5rem 20rem; padding:1rem; border-radius:20px; box-shadow: 5px 5px 5px pink;
+     background: linear-gradient(90deg,rgba(255, 0, 191, 1) 0%, rgba(42, 181, 199, 1) 0%);}
+
+     #info02 {background-color:white; margin:1rem 1rem 1rem 1rem; padding:1rem; border-radius:20px; box-shadow: 5px 5px 5px pink; width:300px; height:300px;}
+
+     #info03 {background-color:white; margin:1rem 1rem 1rem 1rem; padding:1rem; border-radius:20px; box-shadow: 5px 5px 5px pink; width:300px; height:300px;} 
+
+     #info04 {background-color:white; margin:1rem 1rem 1rem 1rem; padding:1rem; border-radius:20px; box-shadow: 5px 5px 5px pink; width:300px; height:300px;} 
+
+     #info05 {background-color:white; margin:1rem 1rem 1rem 1rem; padding:1rem; border-radius:20px; box-shadow: 5px 5px 5px pink; width:300px; height:300px;} 
+
+     #info06 {background-color:white; margin:1rem 1rem 1rem 1rem; padding:1rem; border-radius:20px; box-shadow: 5px 5px 5px pink; width:300px; height:300px;} 
+
+     #info07 {background-color:white; margin:1rem 1rem 1rem 1rem; padding:1rem; border-radius:20px; box-shadow: 5px 5px 5px pink; width:300px; height:300px;} 
+
+     #info08 {background-color:white; margin:1rem 1rem 1rem 1rem; padding:1rem; border-radius:20px; box-shadow: 5px 5px 5px pink; width:300px; height:300px;} 
+
+     #conteudo {display: flex; flex-wrap: wrap; justify-content: center;}
+
+    footer {background-color: aqua; padding:0.5rem; color:blue; text-align: center; font-size: 1.5rem; font-family: sans-serif; clear: both;}
+       

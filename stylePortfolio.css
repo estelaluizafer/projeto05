@@ -1,0 +1,20 @@
+.habilidades {display: block; margin-right: auto; margin-left: auto;
+     width:600px; transition: width 0.8s}
+
+     .habilidades:houver {width:800px;}
+
+     .links2 {background-color:aqua; 
+     box-shadow: 5px 5px 5px pink;
+margin:1rem 1rem 1.5rem 21rem;
+padding: 1.5rem;
+border-radius: 1rem;
+display: flex;
+justify-content: space-evenly;} 
+
+.links2 a {text-decoration: none;
+color: blue;
+font-weight: 800;
+font-family: 'Times New Roman', Times, serif;
+font-size: 20px;}
+
+.linha {border-left: 1px solid purple }
